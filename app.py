@@ -324,7 +324,7 @@ with tab3:
                                 name="Avg Engagement", marker_color=PAN_ACCENT))
         fig_level.add_trace(go.Scatter(x=level_eng["JobLevel"], y=level_eng["AvgBurnout"],
                                     name="Avg Burnout Risk", yaxis="y2",
-                                    mode="lines+markers", line=dict(color="#1a1a2e", width=3)))
+                                    mode="lines+markers", line=dict(color="green", width=3)))
         fig_level.update_layout(
         title="Engagement vs. Burnout Risk by Job Level",
         xaxis=dict(title="Job Level", dtick=1),
