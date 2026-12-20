@@ -18,7 +18,7 @@ This project takes a fundamentally different approach by developing predictive d
 
 ##  Live Dashboard
 
-### 🔗 **Streamlit App:** https://factory-to-customer-shipping-route-efficiency-analysis-hkddpt3.streamlit.app/
+### 🔗 **Streamlit App:** (https://urmhclnwurf9tjgzhpict3.streamlit.app/)
 ---
 
 ## Project Objective
