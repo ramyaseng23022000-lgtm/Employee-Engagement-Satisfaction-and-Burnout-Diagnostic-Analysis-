@@ -1,24 +1,3 @@
-"""
-data_pipeline.py
------------------
-HR Analytics data processing pipeline for the
-"Employee Engagement, Satisfaction, and Burnout Diagnostic Analysis
-at Palo Alto Networks" project.
-
-Responsibilities:
-    1. Load a user-supplied CSV, or generate a realistic synthetic
-       dataset that mirrors the classic IBM HR Analytics schema.
-    2. Validate / clean the data (missing values, ordinal ranges).
-    3. Engineer three core analytical constructs:
-         - Engagement Index        (0-100, standardized composite)
-         - Burnout Risk Score       (0-100 + Low/Medium/High category)
-         - Workload Stress Indicator (0-100 + category)
-
-The module is intentionally dependency-light (pandas + numpy only)
-so it can be imported by the Streamlit app or run standalone for
-testing.
-"""
-
 from __future__ import annotations
 
 import numpy as np
